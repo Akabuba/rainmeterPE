@@ -1,0 +1,9 @@
+[Main]
+Title=DiagNog Monitor
+Description=Info sobre memoria 
+Level=5
+Author=Robe
+
+[Process]
+Echo,"Iniciando MedicaT Widget..."
+Add_Run,"X:\Program Files\Rainmeter\Rainmeter.exe"
